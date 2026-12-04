@@ -35,25 +35,24 @@ export interface ManualPowerBiSnapshot {
 }
 
 export const MANUAL_POWER_BI_SNAPSHOT: ManualPowerBiSnapshot = {
-  // Date-only: the "last refresh" line was cut off in this screenshot, so
-  // updatedAt stays a bare date (the day it was shared) rather than a
-  // fabricated time.
-  updatedAt: '2026-12-01',
+  // Power BI's own "Last Refresh Date" line from the screenshot.
+  updatedAt: '2026-12-04T05:11:00+01:00',
 
-  // The Net FTE ranking runs 1–12 while this screenshot shows 11 Final
-  // Ranking rows: rank #7 belongs to a team not shown here (Antwerpen —
-  // its row is cut off below the visible table).
+  // All twelve teams are in the Final Ranking table (Antwerpen #12), so
+  // every Net FTE rank 1–12 belongs to a visible team — no hidden rank.
+  // Antwerpen's blank "Placements Extra" cell is 0.
   standings: [
-    { finalRanking: 1, team: 'Zwolle', vcdbRanking: 1, vcdbScore: 28736.63, placementsInScope: 209, placementsExtraHoursRule: 7, netFteRanking: 3, netFte: 0.29, factor: 1.7, finalScore: 48852.27 },
-    { finalRanking: 2, team: 'Maastricht', vcdbRanking: 5, vcdbScore: 18962.48, placementsInScope: 145, placementsExtraHoursRule: 3, netFteRanking: 1, netFte: 9.0, factor: 2.5, finalScore: 47406.21 },
-    { finalRanking: 3, team: 'Arnhem', vcdbRanking: 2, vcdbScore: 24633.78, placementsInScope: 220, placementsExtraHoursRule: 10, netFteRanking: 10, netFte: -11.26, factor: 1.3, finalScore: 32023.92 },
-    { finalRanking: 4, team: 'Rotterdam', vcdbRanking: 3, vcdbScore: 21613.63, placementsInScope: 207, placementsExtraHoursRule: 15, netFteRanking: 12, netFte: -15.1, factor: 1.0, finalScore: 21613.63 },
-    { finalRanking: 5, team: 'Alkmaar', vcdbRanking: 4, vcdbScore: 19930.0, placementsInScope: 183, placementsExtraHoursRule: 3, netFteRanking: 11, netFte: -14.95, factor: 1.0, finalScore: 19930.0 },
-    { finalRanking: 6, team: 'Groningen', vcdbRanking: 6, vcdbScore: 14711.27, placementsInScope: 101, placementsExtraHoursRule: 5, netFteRanking: 8, netFte: -3.2, factor: 1.3, finalScore: 19124.65 },
-    { finalRanking: 7, team: 'Breda', vcdbRanking: 9, vcdbScore: 8759.5, placementsInScope: 82, placementsExtraHoursRule: 5, netFteRanking: 2, netFte: 0.47, factor: 2.0, finalScore: 17519.0 },
-    { finalRanking: 8, team: 'Eindhoven', vcdbRanking: 8, vcdbScore: 10289.39, placementsInScope: 97, placementsExtraHoursRule: 7, netFteRanking: 4, netFte: -1.45, factor: 1.5, finalScore: 15434.08 },
-    { finalRanking: 9, team: 'Leeuwarden', vcdbRanking: 7, vcdbScore: 10389.1, placementsInScope: 111, placementsExtraHoursRule: 9, netFteRanking: 9, netFte: -3.8, factor: 1.3, finalScore: 13505.83 },
-    { finalRanking: 10, team: 'Utrecht', vcdbRanking: 11, vcdbScore: 6743.69, placementsInScope: 94, placementsExtraHoursRule: 2, netFteRanking: 5, netFte: -1.45, factor: 1.4, finalScore: 9441.16 },
-    { finalRanking: 11, team: 'Middelburg', vcdbRanking: 10, vcdbScore: 7211.17, placementsInScope: 87, placementsExtraHoursRule: 11, netFteRanking: 6, netFte: -1.6, factor: 1.3, finalScore: 9374.53 },
+    { finalRanking: 1, team: 'Zwolle', vcdbRanking: 1, vcdbScore: 28809.16, placementsInScope: 213, placementsExtraHoursRule: 9, netFteRanking: 3, netFte: 0.29, factor: 1.7, finalScore: 48975.57 },
+    { finalRanking: 2, team: 'Maastricht', vcdbRanking: 5, vcdbScore: 18940.04, placementsInScope: 149, placementsExtraHoursRule: 3, netFteRanking: 1, netFte: 9.0, factor: 2.5, finalScore: 47350.09 },
+    { finalRanking: 3, team: 'Arnhem', vcdbRanking: 2, vcdbScore: 25304.96, placementsInScope: 230, placementsExtraHoursRule: 11, netFteRanking: 10, netFte: -11.71, factor: 1.3, finalScore: 32896.44 },
+    { finalRanking: 4, team: 'Rotterdam', vcdbRanking: 3, vcdbScore: 21856.24, placementsInScope: 213, placementsExtraHoursRule: 13, netFteRanking: 12, netFte: -15.1, factor: 1.0, finalScore: 21856.24 },
+    { finalRanking: 5, team: 'Groningen', vcdbRanking: 6, vcdbScore: 14928.98, placementsInScope: 103, placementsExtraHoursRule: 4, netFteRanking: 8, netFte: -3.2, factor: 1.3, finalScore: 19407.67 },
+    { finalRanking: 6, team: 'Alkmaar', vcdbRanking: 4, vcdbScore: 19320.37, placementsInScope: 187, placementsExtraHoursRule: 2, netFteRanking: 11, netFte: -14.95, factor: 1.0, finalScore: 19320.37 },
+    { finalRanking: 7, team: 'Breda', vcdbRanking: 9, vcdbScore: 8739.71, placementsInScope: 82, placementsExtraHoursRule: 5, netFteRanking: 2, netFte: 1.35, factor: 2.0, finalScore: 17479.41 },
+    { finalRanking: 8, team: 'Eindhoven', vcdbRanking: 8, vcdbScore: 10062.98, placementsInScope: 101, placementsExtraHoursRule: 7, netFteRanking: 4, netFte: -1.45, factor: 1.5, finalScore: 15094.46 },
+    { finalRanking: 9, team: 'Leeuwarden', vcdbRanking: 7, vcdbScore: 10731.98, placementsInScope: 114, placementsExtraHoursRule: 8, netFteRanking: 9, netFte: -3.8, factor: 1.3, finalScore: 13951.58 },
+    { finalRanking: 10, team: 'Utrecht', vcdbRanking: 11, vcdbScore: 7138.45, placementsInScope: 107, placementsExtraHoursRule: 2, netFteRanking: 5, netFte: -1.45, factor: 1.4, finalScore: 9993.83 },
+    { finalRanking: 11, team: 'Middelburg', vcdbRanking: 10, vcdbScore: 7444.06, placementsInScope: 88, placementsExtraHoursRule: 11, netFteRanking: 6, netFte: -1.6, factor: 1.3, finalScore: 9677.28 },
+    { finalRanking: 12, team: 'Antwerpen', vcdbRanking: 12, vcdbScore: 5165.23, placementsInScope: 14, placementsExtraHoursRule: 0, netFteRanking: 7, netFte: -3.0, factor: 1.3, finalScore: 6714.8 },
   ],
 };
